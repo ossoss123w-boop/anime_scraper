@@ -3,7 +3,7 @@ import base64
 import requests
 from bs4 import BeautifulSoup
 
-server = "https://witanime.site/"
+server = "https://witaanime.com/"
 
 
 def get_soup(url):
